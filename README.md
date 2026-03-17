@@ -1,7 +1,7 @@
 # Hi, I'm Anupriya 👋
 
 ## 👩‍🎓 About Me
-- MCA Student
+- MCA graduate
 - Interested in Data Science & AI
 - Passionate about solving real-world problems
 
@@ -9,24 +9,26 @@
 - Python
 - SQL
 - Machine Learning
+- EDA
 - NLP
+- CNN
 - Computer Vision
-- Django
 
 ## 🛠️ Tools & Technologies
 - Pandas, NumPy
+- Seaborn, Matplotlib
 - OpenCV
 - TensorFlow / PyTorch
 - Power BI
 
 ## 📚 Currently Learning
 - Deep Learning
-- Advanced NLP
-- Model Deployment
+- NLP
+- Generative AI
 
 ## 📫 Contact
-- Email: your-email@example.com
-- LinkedIn: your-link
+- Email: anupriyapk6901@gmail.com
+- LinkedIn: https://www.linkedin.com/in/anupriyapkk
 
 ## 🎯 Goal
-To become a Data Scientist and work on impactful AI solutions.
+To become a Data Scientist/ML Engineer and work on impactful AI solutions.
